@@ -1,0 +1,99 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: rgba(26, 25, 25, 0.634);
+}
+.card{
+    /* position: relative; */
+    /* height: 600px; */
+    width: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 100px auto 0;
+    padding: 40px 35px;
+    background: rgb(2,0,36);
+    background: linear-gradient(300deg, rgb(7, 106, 29) 0%, rgb(4, 191, 220) 77%, rgb(26, 157, 196) 100%);
+    color: white;
+}
+.search{
+    margin-top: -490px;
+    margin-left: 40px;
+    /* background-color: black; */
+    display: flex;
+    justify-content: space-evenly;
+}
+.search input{
+    height: 30px;
+    width: 220px;
+    border-radius: 50px;
+    border: none;
+    padding: 10px;
+}
+.search button{
+    border: none;
+    border-radius: 100%;
+    padding: 15px;
+   margin-left: 10px;
+    
+}
+ .weather .images img{
+    /* background-color: red; */
+    height: 120px;
+    width: 120px;
+    margin-left: -230px;
+    margin-top: 10px;
+}
+.weather .temp{
+    font-size: 62px;
+    margin-left: -260px;
+    margin-top: 20px;
+}
+.weather .city{
+    font-size: 62px;
+    margin-left: -260px;
+    margin-top: 10px;
+}
+.weather .part{
+    /* background-color: red; */
+    /* margin-top: 100px; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-left: -350px;
+    margin-top: 10px;
+    /* margin-left: 30px; */
+}
+.weather .part .humidity img
+{
+    /* background-color: blue; */
+    /* height: 70px; */
+    width: 70px;
+}
+.weather .part .wind img{
+    /* height: 70px; */
+    width: 70px;
+}
+.weather .humidity {
+    /* background-color: red; */
+    width: 140px;
+    display: flex;
+    justify-content: space-around;
+    /* margin-left:0px; */
+    margin-top: 70px;
+}
+.weather .wind {
+    /* background-color: red; */
+    width: 180px;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 70px;
+    margin-left: 40px;
+}
+ .weather{
+    margin-top: 60px;
+    /* background-color: red; */
+    display: block;
+}

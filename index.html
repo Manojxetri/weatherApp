@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="card">
+        <div class="search">
+            <input type="text" placeholder="enter your city name" class="text" spellcheck="false">
+            <button class="buton"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <div class="weather">
+            <div class="images">
+                <img src="clear.png" alt="weather photos" class="photo">
+            </div>
+            <h1 class="temp">21°c</h1>
+            <h1 class="city">Nepal</h1>
+            <div class="part">
+                <div class="humidity">
+                    <div class="humid-photo">
+                    <img src="humidity.png">
+                </div>
+                    <div class="humid-text">
+                    <p class="humi">48%</p>
+                    <p>humidity</p>
+                    </div>
+                </div>
+                <div class="wind">
+                    <div class="wind-photo">
+                    <img src="wind.png" >
+                </div>
+                    <div class="wind-text">
+                    <p class="wind-speed">10.29 km/h</p>
+                    <p>wind speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
